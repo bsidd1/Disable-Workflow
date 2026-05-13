@@ -1,0 +1,13 @@
+nane: Disable Workflow
+
+on:
+  push: 
+   brsnchs: [ main ]
+
+jobs:
+  disable:
+     run-on: ubuntu-latest
+
+     steps:
+        - name: b.sidd
+          run echo "Disable Workflow"
